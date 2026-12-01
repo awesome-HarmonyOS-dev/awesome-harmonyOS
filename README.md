@@ -345,3 +345,8 @@
 - [华为开发者社区论坛](https://developer.huawei.com/consumer/cn/forum/) - 鸿蒙开发问题交流与技术讨论。
 
 > 欢迎在评论区补充遗漏的工具与教程，本文持续更新。
+
+
+## 开源应用索引（hmapp）
+
+- [鸿蒙 PC 开源软件索引（68 款，按类别整理）](hmapp-apps.md) - 数据来自 hmapp.atomgit.com，按开发、数据库、网络、办公、图形、音视频、科学计算等类别整理。
