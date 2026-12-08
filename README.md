@@ -422,4 +422,4 @@ OpenHarmony PC Developer 社区的[「鸿蒙应用开发」文档](https://ohpcd
 
 ## 开源应用索引（hmapp）
 
-- [鸿蒙 PC 开源软件索引（68 款，按类别整理）](hmapp-apps.md) - 数据来自 hmapp.atomgit.com，按开发、数据库、网络、办公、图形、音视频、科学计算等类别整理。
+- [鸿蒙 PC 开源软件索引（68 款，按类别整理）](https://hmapp.atomgit.com) - 数据来自 hmapp.atomgit.com，按开发、数据库、网络、办公、图形、音视频、科学计算等类别整理。
